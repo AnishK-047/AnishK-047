@@ -1,68 +1,89 @@
-👋 Hi, I'm Anish K
+# 👋 Hi, I'm Anish K
 
-I work with data to explore patterns, uncover insights, and build structured solutions using analytical and visualization tools. My background combines logical problem-solving with a strong foundation in structured data systems and reporting workflows.
+I build structured, data-driven solutions using modern analytics and reporting tools. My work focuses on turning raw datasets into clear insights through querying, transformation, modeling, and visualization.
 
-I focus on transforming raw datasets into meaningful information through cleaning, modeling, querying, and visualization.
+I emphasize clean logic, optimized queries, and performance-focused reporting.
 
-🛠 Tools & Technologies
+---
+## 🛠 Tools & Technologies
 
-Programming & Analysis
+### 💻 Languages & Programming
 
-Python (Pandas, NumPy, Matplotlib, Seaborn)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
 
-BeautifulSoup
+---
 
-Databases
+### 🗄 Databases
 
-MySQL
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RDBMS-000000?style=for-the-badge&logo=databricks&logoColor=white"/>
+</p>
 
-SQL (Joins, Subqueries, Aggregations, Query Optimization)
+---
 
-RDBMS Concepts
+### 📊 Data Analysis & Visualization
 
-Visualization & Reporting
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+</p>
 
-Power BI (DAX, Power Query, Data Modeling, RLS)
+---
 
-Power Pivot
+### 📈 Business Intelligence & Reporting
 
-Advanced Excel
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/DAX-1F4E79?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
 
-Concepts
+---
 
-Data Cleaning & Transformation
+### 🔄 Other Tools
 
-ETL Processes
+<p>
+  <img src="https://img.shields.io/badge/BeautifulSoup-43B02A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
-Exploratory Data Analysis (EDA)
+---
 
-KPI Reporting
+## 📌 Highlighted Project Strengths
 
-Descriptive & Inferential Statistics
+✔ Designed relational schemas normalized up to 3NF
 
-Hypothesis Testing
+✔ Written optimized SQL queries for analytical reporting
 
-📊 What You’ll Find in My Repositories
+✔ Built interactive Power BI dashboards with DAX measures
 
-Structured SQL database projects
+✔ Performed large-scale exploratory analysis using Python
 
-Python-based exploratory analysis
+✔ Automated recurring reporting workflows
 
-Business dashboards in Power BI
+---
 
-Performance reporting workflows
+## 📂 What to Expect in My Repositories
 
-End-to-end data handling from raw input to insight generation
+* End-to-end analytical workflows
+* Clean, well-structured SQL scripts
+* Business-ready dashboards
+* Documented problem statements and solution logic
+* Practical implementations with measurable outcomes
 
-🌍 Background
+---
 
-🎓 Bachelor of Science in Animation & Visual Effects
-📍 Based in Bengaluru, India
 
-My transition into analytics reflects a strong interest in structured thinking, systems, and decision-focused reporting.
+## 📫 Connect
 
-📫 Connect With Me
+* LinkedIn: linkedin.com/in/anishk014
+* GitHub: github.com/AnishK-047
 
-LinkedIn: linkedin.com/in/anishk014
-
-GitHub: github.com/AnishK-047
+---
