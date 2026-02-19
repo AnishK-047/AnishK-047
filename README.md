@@ -38,9 +38,13 @@ I emphasize clean logic, optimized queries, and performance-focused reporting.
 ## 📌 Highlighted Project Strengths
 
 ✔ Designed relational schemas normalized up to 3NF
+
 ✔ Written optimized SQL queries for analytical reporting
+
 ✔ Built interactive Power BI dashboards with DAX measures
+
 ✔ Performed large-scale exploratory analysis using Python
+
 ✔ Automated recurring reporting workflows
 
 ---
@@ -52,13 +56,6 @@ I emphasize clean logic, optimized queries, and performance-focused reporting.
 * Business-ready dashboards
 * Documented problem statements and solution logic
 * Practical implementations with measurable outcomes
-
----
-
-## 📫 Connect
-
-* LinkedIn: linkedin.com/in/anishk014
-* GitHub: github.com/AnishK-047
 
 ---
 
@@ -79,3 +76,5 @@ I emphasize clean logic, optimized queries, and performance-focused reporting.
   <img src="https://img.shields.io/badge/BeautifulSoup-43B02A?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
+
+---
