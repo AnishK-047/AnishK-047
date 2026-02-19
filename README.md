@@ -8,33 +8,6 @@ I emphasize clean logic, optimized queries, and performance-focused reporting.
 
 ---
 
-## 🔧 Technical Toolkit
-
-**Languages & Analysis**
-
-* Python (Pandas, NumPy, Matplotlib, Seaborn)
-* SQL (Joins, CTEs, Subqueries, Aggregations, Indexing)
-
-**Databases**
-
-* MySQL
-* Relational Database Design (Normalization, 3NF, Schema Modeling)
-
-**Business Intelligence**
-
-* Power BI (DAX, Power Query, Data Modeling, RLS)
-* Advanced Excel (Power Pivot, Lookup Functions, Pivot Tables)
-
-**Core Concepts**
-
-* Data Cleaning & Transformation
-* Exploratory Data Analysis (EDA)
-* KPI Development & Performance Tracking
-* Statistical Analysis & Hypothesis Testing
-* ETL Workflows
-
----
-
 ## 📌 Highlighted Project Strengths
 
 ✔ Designed relational schemas normalized up to 3NF
