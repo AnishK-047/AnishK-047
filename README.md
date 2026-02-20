@@ -2,6 +2,8 @@
 
 # 👋 Hi, I'm Anish K
 
+<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+
 I build structured, data-driven solutions using modern analytics and reporting tools. My work focuses on turning raw datasets into clear insights through querying, transformation, modeling, and visualization.
 
 I emphasize clean logic, optimized queries, and performance-focused reporting.
